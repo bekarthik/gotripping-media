@@ -1,1 +1,0 @@
-# gotripping-media
